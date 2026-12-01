@@ -1,0 +1,11 @@
+main:
+  - title: "People"
+    url: /team/
+  - title: "Research"
+    url: /projects/
+  - title: "Publications"
+    url: /publications/
+  - title: "News"
+    url: /posts/
+  - title: "About"
+    url: /about/
